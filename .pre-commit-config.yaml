@@ -1,0 +1,29 @@
+repos:
+  # General formatting and linting
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      # Remove trailing whitespace
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
+      # Ensure files end with exactly one newline
+      - id: end-of-file-fixer
+      # Check for large files
+      - id: check-added-large-files
+        args: ["--maxkb=1000"]
+      # Check YAML syntax
+      - id: check-yaml
+      # Check JSON syntax
+      - id: check-json
+      # Check for merge conflicts
+      - id: check-merge-conflict
+      # Mixed line endings
+      - id: mixed-line-ending
+        args: ["--fix=lf"]
+
+  # Nix formatting
+  - repo: https://github.com/NixOS/nixfmt
+    rev: v1.0.0
+    hooks:
+      - id: nixfmt
+        files: \.nix$

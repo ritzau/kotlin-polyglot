@@ -1,0 +1,10 @@
+# nix-direnv
+/.direnv/
+
+# Nix Polyglot
+/.cache/
+/result
+
+# Gradle
+/.gradle/
+/build/
